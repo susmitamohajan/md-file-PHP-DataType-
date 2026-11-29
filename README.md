@@ -9,6 +9,7 @@ $name = "susmita";
 echo $name;
 
 2. Number = A Number is used to store numeric values.There are two types of numbers.
+
  ==> Integers : Integers are whole numbers that do not have decimal points.They can be positive,negative or zero.
  $price = 100;
 
