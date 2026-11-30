@@ -7,18 +7,17 @@
 
 1. String = A String is a data type in JavaScript used to store text,words,sentences or characters by single quotes or double quotes.
 
-ex: $name = 'susmita';
-    $name = "susmita";
+   ex: $name = 'susmita';
 
     echo $name;
 
 2. Number = A Number is used to store numeric values.There are two types of numbers.
 
- ==> Integers : Integers are whole numbers that do not have decimal points.They can be positive,negative or zero.
-     ex: $price = 100;
+   ==> Integers : Integers are whole numbers that do not have decimal points.They can be positive,negative or zero.
+       ex: $price = 100;
 
- ==> Float : A float is a number that contains a decimal point.
-     ex: $pi = 3.14;
+   ==> Float : A float is a number that contains a decimal point.
+       ex: $pi = 3.14;
 
 3. Boolean = A boolean data type represents only two values ( True or False ).  
    $isStudent = true;
@@ -26,31 +25,31 @@ ex: $name = 'susmita';
    var_dump($isStudent);
 
 4. Null = Null represents a variable with no value . 
-   $user = null;
+    ex:  $user = null;
 
-   var_dump($name);
+         var_dump($name);
 
 5. Undefined = An undefined variable is a variable that has not been declared or assigned a value.
-echo $age;
+    ex: echo $age;
 
 6. Array = An array is a variable that can store multiple values in a single variable.
-   $fruits = ["Apple", "Mango", "Banana"];
+    ex : $fruits = ["Apple", "Mango", "Banana"];
 
-   echo $fruits[0]; 
-   echo $fruits[1];
-   echo $fruits[2];
+          echo $fruits[0]; 
+          echo $fruits[1];
+          echo $fruits[2];
 
 7. Object =  An Object is a collectin of related data stored in key-value pairs.
-    class Student {
-    public $name = "Susmita";
-    public $age = 25;
+     ex:  class Student {
+           public $name = "Susmita";
+           public $age = 25;
 
-    public function study() {
-        echo "I am studying";
-      }
-    }
+           public function study() {
+                  echo "I am studying";
+              }
+           }
 
-    $student = new Student();
+           $student = new Student();
 
    echo $student->name;
    echo $student->age;
