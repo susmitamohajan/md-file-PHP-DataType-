@@ -1,57 +1,59 @@
-DATA TYPE => Data type is a classification that defines what kind of data is stored in a variable 
-let name = 'Susmita';
-let age = 20;
+==> DATA TYPE : Data type is a classification that defines what kind of data is stored in a variable.
+
+ $name = 'Susmita';
+ $age = 20;
+
+==> Variable : A variable is a container used to storedata in a program. 
 
 1. String = A String is a data type in JavaScript used to store text,words,sentences or characters by single quotes or double quotes.
-$name = 'susmita';
-$name = "susmita";
 
-echo $name;
+ex: $name = 'susmita';
+    $name = "susmita";
+
+    echo $name;
 
 2. Number = A Number is used to store numeric values.There are two types of numbers.
 
  ==> Integers : Integers are whole numbers that do not have decimal points.They can be positive,negative or zero.
- $price = 100;
+     ex: $price = 100;
 
  ==> Float : A float is a number that contains a decimal point.
-     &pi = 3.14;
+     ex: $pi = 3.14;
 
 3. Boolean = A boolean data type represents only two values ( True or False ).  
-$isStudent = true;
+   $isStudent = true;
 
-var_dump($isStudent);
-
-Variable = A variable is a container used to storedata in a program. 
+   var_dump($isStudent);
 
 4. Null = Null represents a variable with no value . 
-$user = null;
+   $user = null;
 
-var_dump($name);
+   var_dump($name);
 
 5. Undefined = An undefined variable is a variable that has not been declared or assigned a value.
 echo $age;
 
 6. Array = An array is a variable that can store multiple values in a single variable.
-$fruits = ["Apple", "Mango", "Banana"];
+   $fruits = ["Apple", "Mango", "Banana"];
 
-echo $fruits[0]; 
-echo $fruits[1];
-echo $fruits[2];
+   echo $fruits[0]; 
+   echo $fruits[1];
+   echo $fruits[2];
 
 7. Object =  An Object is a collectin of related data stored in key-value pairs.
-class Student {
+    class Student {
     public $name = "Susmita";
     public $age = 25;
 
     public function study() {
         echo "I am studying";
+      }
     }
-}
 
-$student = new Student();
+    $student = new Student();
 
-echo $student->name;
-echo $student->age;
+   echo $student->name;
+   echo $student->age;
 
 $student->study();
 
